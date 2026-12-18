@@ -9,8 +9,8 @@ code.cloudfoundry.org/cfhttp/v2
 # code.cloudfoundry.org/debugserver v0.128.0
 ## explicit; go 1.26.7
 code.cloudfoundry.org/debugserver
-# code.cloudfoundry.org/lager/v3 v3.98.0
-## explicit; go 1.26.0
+# code.cloudfoundry.org/lager/v3 v3.99.0
+## explicit; go 1.26.7
 code.cloudfoundry.org/lager/v3
 code.cloudfoundry.org/lager/v3/internal/truncate
 code.cloudfoundry.org/lager/v3/lagerctx
