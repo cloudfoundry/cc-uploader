@@ -8,8 +8,8 @@ code.cloudfoundry.org/debugserver v0.129.0 h1:sXGKx9TQI/P0MXqVUUectCIzPqdDt4B+zB
 code.cloudfoundry.org/debugserver v0.129.0/go.mod h1:djQLSRA7hWYlL73IoeILEjk3fcSM2ceK4o2qLWeUQuQ=
 code.cloudfoundry.org/lager v2.0.0+incompatible h1:WZwDKDB2PLd/oL+USK4b4aEjUymIej9My2nUQ9oWEwQ=
 code.cloudfoundry.org/lager v2.0.0+incompatible/go.mod h1:O2sS7gKP3HM2iemG+EnwvyNQK7pTSC6Foi4QiMp9sSk=
-code.cloudfoundry.org/lager/v3 v3.99.0 h1:8Tmr5dQ89jonkxwdEE7Oqa7pMM0zmqqzr2fcFH8Jmyw=
-code.cloudfoundry.org/lager/v3 v3.99.0/go.mod h1:cg75ddc2Zkm33aMfFwfvzU90PUiSYZdnor1pNswkME4=
+code.cloudfoundry.org/lager/v3 v3.100.0 h1:mT6sHfNgPJ39F/3SWoIhX0QwW2arYR4PtFOqfwGGWwE=
+code.cloudfoundry.org/lager/v3 v3.100.0/go.mod h1:5w+WuxvNLGbwjTKwZgmoEw1JTSSsi97qWxdyCFXaQaI=
 code.cloudfoundry.org/locket v0.0.0-20221110203340-76a930295e59 h1:oglZYmMS7wqvH7KbTRCSEE5vA8tkIqaaC0cBIFXt0ns=
 code.cloudfoundry.org/locket v0.0.0-20221110203340-76a930295e59/go.mod h1:AwHLRkdXtttLXNB8RHgLfErJ2kKafH62AR2OClhy6xI=
 code.cloudfoundry.org/runtimeschema v0.0.0-20240514235758-31be7684c5bf h1:sTpfHaU+tgDeRO/fRnyr91gvf1FaJk3ZNiJHiHq4nko=
