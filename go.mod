@@ -4,13 +4,13 @@ go 1.27.3
 
 require (
 	code.cloudfoundry.org/cfhttp/v2 v2.107.0
-	code.cloudfoundry.org/debugserver v0.128.0
+	code.cloudfoundry.org/debugserver v0.129.0
 	code.cloudfoundry.org/lager/v3 v3.99.0
 	code.cloudfoundry.org/runtimeschema v0.0.0-20240514235758-31be7684c5bf
 	code.cloudfoundry.org/tlsconfig v0.76.0
 	github.com/cloudfoundry/dropsonde v1.1.0
-	github.com/onsi/ginkgo/v2 v2.37.0
-	github.com/onsi/gomega v1.45.0
+	github.com/onsi/ginkgo/v2 v2.40.0
+	github.com/onsi/gomega v1.47.2
 	github.com/tedsuo/ifrit v0.0.0-20260908181113-dd353a7daa27
 	github.com/tedsuo/rata v1.0.0
 )
